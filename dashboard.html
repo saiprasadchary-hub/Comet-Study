@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+    <div class="dashboard-container">
+        <!-- Header -->
+        <header class="dashboard-header">
+            <div class="header-left">
+                <button id="back-button" class="back-button">
+                    <span class="material-icons">Back</span>
+                    Back 
+                </button>
+            </div>
+            <div class="header-center">
+                <h1 class="dashboard-title">
+                    <span class="comet-logo">
+                        <span class="comet-icon"></span>
+                        
+                    </span>
+                    Dashboard
+                </h1>
+            </div>
+            <div class="header-right">
+                <button id="settings-btn" class="icon-button" title="Settings">
+                    <span class="material-icons">settings</span>
+                </button>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="dashboard-main">
+            <!-- Stats Overview -->
+            <section class="stats-section">
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-icon study-sessions">
+                            <span class="material-icons">school</span>
+                        </div>
+                        <div class="stat-content">
+                            <h3 class="stat-value" id="sessions-count">0</h3>
+                            <p class="stat-label">Study Sessions</p>
+                            <div class="stat-trend positive">
+                                <span class="material-icons">trending_up</span>
+                                <span>12% increase</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-icon questions-asked">
+                            <span class="material-icons">help</span>
+                        </div>
+                        <div class="stat-content">
+                            <h3 class="stat-value" id="questions-count">0</h3>
+                            <p class="stat-label">Questions Asked</p>
+                            <div class="stat-trend positive">
+                                <span class="material-icons">trending_up</span>
+                                <span>8% increase</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-icon focus-time">
+                            <span class="material-icons">schedule</span>
+                        </div>
+                        <div class="stat-content">
+                            <h3 class="stat-value" id="focus-time">0h 0m</h3>
+                            <p class="stat-label">Focus Time</p>
+                            <div class="stat-trend positive">
+                                <span class="material-icons">trending_up</span>
+                                <span>15% increase</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-icon progress">
+                            <span class="material-icons">insights</span>
+                        </div>
+                        <div class="stat-content">
+                            <h3 class="stat-value" id="progress-percent">0%</h3>
+                            <p class="stat-label">Overall Progress</p>
+                            <div class="stat-trend positive">
+                                <span class="material-icons">trending_up</span>
+                                <span>5% increase</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Recent Activity & Progress Charts -->
+            <section class="content-grid">
+                <!-- Recent Activity -->
+                <div class="content-card">
+                    <div class="card-header">
+                        <h2 class="card-title">Recent Activity</h2>
+                        <button class="view-all-button">View All</button>
+                    </div>
+                    <div class="activity-list" id="activity-list">
+                        <!-- Activities will be populated by JavaScript -->
+                    </div>
+                </div>
+
+                <!-- Progress Chart -->
+                <div class="content-card">
+                    <div class="card-header">
+                        <h2 class="card-title">Study Progress</h2>
+                        <div class="time-filter">
+                            <select id="time-range">
+                                <option value="7d">Last 7 Days</option>
+                                <option value="30d">Last 30 Days</option>
+                                <option value="90d">Last 90 Days</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="chart-container">
+                        <canvas id="progress-chart"></canvas>
+                    </div>
+                </div>
+
+                <!-- Study Topics -->
+                <div class="content-card">
+                    <div class="card-header">
+                        <h2 class="card-title">Study Topics</h2>
+                    </div>
+                    <div class="topics-list" id="topics-list">
+                        <!-- Topics will be populated by JavaScript -->
+                    </div>
+                </div>
+
+                <!-- Quick Actions -->
+                <div class="content-card">
+                    <div class="card-header">
+                        <h2 class="card-title">Quick Actions</h2>
+                    </div>
+                    <div class="quick-actions-grid">
+                        <button class="quick-action-card" id="new-study-session">
+                            <span class="material-icons">add_circle</span>
+                            <span>New Study Session</span>
+                        </button>
+                        <button class="quick-action-card" id="view-flashcards">
+                            <span class="material-icons">style</span>
+                            <span>View Flashcards</span>
+                        </button>
+                        <button class="quick-action-card" id="practice-quiz">
+                            <span class="material-icons">quiz</span>
+                            <span>Practice Quiz</span>
+                        </button>
+                        <button class="quick-action-card" id="analysis-report">
+                            <span class="material-icons">analytics</span>
+                            <span>Analysis Report</span>
+                        </button>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="dashboard.js"></script>
+</body>
+</html>

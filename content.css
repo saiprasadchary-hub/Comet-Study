@@ -1,0 +1,309 @@
+/* Comet LearnMate Content Script Styles */
+
+.comet-highlight-popup {
+    position: fixed;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+    border: 1px solid #e0e0e0;
+    z-index: 10000;
+    font-family: 'Inter', 'Google Sans', sans-serif;
+    animation: cometSlideUp 0.2s ease-out;
+}
+
+@keyframes cometSlideUp {
+    from { 
+        opacity: 0; 
+        transform: translateY(10px); 
+    }
+    to { 
+        opacity: 1; 
+        transform: translateY(0); 
+    }
+}
+
+.comet-popup-content {
+    display: flex;
+    gap: 4px;
+    padding: 8px;
+}
+
+.comet-popup-btn {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    padding: 8px;
+    background: none;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 11px;
+    color: #5F6368;
+    transition: all 0.2s;
+    min-width: 60px;
+}
+
+.comet-popup-btn:hover {
+    background: #E8F0FE;
+    color: #1A73E8;
+}
+
+.comet-popup-btn .material-icons {
+    font-size: 18px;
+}
+
+/* Result Popup Styles */
+.comet-result-popup {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+    border: 1px solid #e0e0e0;
+    z-index: 10001;
+    width: 90%;
+    max-width: 500px;
+    max-height: 80vh;
+    overflow: hidden;
+    font-family: 'Inter', 'Google Sans', sans-serif;
+    animation: cometScaleIn 0.2s ease-out;
+}
+
+@keyframes cometScaleIn {
+    from { 
+        opacity: 0; 
+        transform: translate(-50%, -50%) scale(0.9); 
+    }
+    to { 
+        opacity: 1; 
+        transform: translate(-50%, -50%) scale(1); 
+    }
+}
+
+.comet-result-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 20px;
+    border-bottom: 1px solid #e0e0e0;
+    background: #F8F9FA;
+}
+
+.comet-result-header h3 {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 600;
+    color: #202124;
+}
+
+.comet-close-btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 4px;
+    border-radius: 50%;
+    color: #5F6368;
+    transition: background-color 0.2s;
+}
+
+.comet-close-btn:hover {
+    background: #E8F0FE;
+}
+
+.comet-result-content {
+    padding: 20px;
+    max-height: 400px;
+    overflow-y: auto;
+    line-height: 1.5;
+    color: #202124;
+}
+
+.comet-result-actions {
+    display: flex;
+    gap: 8px;
+    padding: 16px 20px;
+    border-top: 1px solid #e0e0e0;
+    background: #F8F9FA;
+}
+
+.comet-action-btn {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 8px 16px;
+    background: white;
+    border: 1px solid #DADCE0;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 13px;
+    color: #5F6368;
+    transition: all 0.2s;
+}
+
+.comet-action-btn:hover {
+    background: #E8F0FE;
+    border-color: #1A73E8;
+    color: #1A73E8;
+}
+
+/* Quiz Popup Styles */
+.comet-quiz-popup {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+    border: 1px solid #e0e0e0;
+    z-index: 10001;
+    width: 90%;
+    max-width: 500px;
+    font-family: 'Inter', 'Google Sans', sans-serif;
+    animation: cometScaleIn 0.2s ease-out;
+}
+
+.comet-quiz-content {
+    padding: 20px;
+}
+
+.comet-quiz-question {
+    font-size: 16px;
+    font-weight: 500;
+    margin-bottom: 16px;
+    color: #202124;
+}
+
+.comet-quiz-options {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+.comet-quiz-option {
+    padding: 12px 16px;
+    background: #F8F9FA;
+    border: 1px solid #DADCE0;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.2s;
+    text-align: left;
+}
+
+.comet-quiz-option:hover {
+    background: #E8F0FE;
+    border-color: #1A73E8;
+}
+
+.comet-quiz-option.selected {
+    background: #E8F0FE;
+    border-color: #1A73E8;
+    color: #1A73E8;
+}
+
+.comet-quiz-option.correct {
+    background: #E6F4EA;
+    border-color: #34A853;
+    color: #137333;
+}
+
+.comet-quiz-option.incorrect {
+    background: #FCE8E6;
+    border-color: #EA4335;
+    color: #C5221F;
+}
+
+.comet-quiz-feedback {
+    padding: 12px 16px;
+    border-radius: 8px;
+    margin-bottom: 16px;
+    font-size: 14px;
+}
+
+.comet-quiz-feedback.correct {
+    background: #E6F4EA;
+    color: #137333;
+    border: 1px solid #34A853;
+}
+
+.comet-quiz-feedback.incorrect {
+    background: #FCE8E6;
+    color: #C5221F;
+    border: 1px solid #EA4335;
+}
+
+.comet-quiz-actions {
+    display: flex;
+    gap: 8px;
+    justify-content: flex-end;
+}
+
+/* Overlay for popups */
+.comet-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: 9999;
+    animation: cometFadeIn 0.2s ease-out;
+}
+
+@keyframes cometFadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+/* Highlight animation for selected text */
+.comet-highlighted-text {
+    background-color: #E8F0FE !important;
+    border-radius: 2px;
+    padding: 1px 2px;
+    transition: background-color 0.2s;
+}
+
+/* Loading spinner */
+.comet-loading {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 16px;
+    color: #5F6368;
+    font-size: 14px;
+}
+
+.comet-spinner {
+    width: 16px;
+    height: 16px;
+    border: 2px solid #E8F0FE;
+    border-top: 2px solid #1A73E8;
+    border-radius: 50%;
+    animation: cometSpin 1s linear infinite;
+}
+
+@keyframes cometSpin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/* Responsive adjustments */
+@media (max-width: 480px) {
+    .comet-popup-content {
+        flex-wrap: wrap;
+    }
+    
+    .comet-popup-btn {
+        min-width: 70px;
+    }
+    
+    .comet-result-popup,
+    .comet-quiz-popup {
+        width: 95%;
+        margin: 0 10px;
+    }
+}

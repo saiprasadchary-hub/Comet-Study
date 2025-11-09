@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Page Analysis - Comet Study</title>
+    <link rel="stylesheet" href="sidebar.css">
+    <link href="https://fonts.googleapis.com/css2?family=Google+Sans:ital,wght@0,400;0,500;0,700;1,400;1,500;1,700&display=swap" rel="stylesheet">
+    <link href="assets/material-icons.css" rel="stylesheet">
+</head>
+<body>
+    <div class="sidebar-container">
+        <header class="sidebar-header">
+            <div class="header-content">
+                <div class="logo">
+                    <img src="https://play-lh.googleusercontent.com/BlNHkzKeSb6wdZGKOHs6AUlnc5D3B9eRWdv31cw8vhaQtRlDC9Oyr5D9vh1_qntBlRIIa-jryhKXvt-f5N7M9x4=w240-h480-rw" 
+                         alt="Comet Study" 
+                         class="comet-image">
+                    <div class="logo-text">Page Analysis</div>
+                </div>
+            </div>
+            <div class="header-actions">
+                <button class="icon-button" id="back-to-chat" title="Back to Chat">
+                    <span class="material-icons">Back</span>
+                </button>
+            </div>
+        </header>
+
+        <div class="analysis-content">
+            <!-- Current Page Info -->
+            <div class="section">
+                <h3 class="section-title">Current Page</h3>
+                <div class="page-info-card">
+                    <div class="page-icon">
+                        <span class="material-icons">language</span>
+                    </div>
+                    <div class="page-details">
+                        <div class="page-title" id="page-title">Loading...</div>
+                        <div class="page-url" id="page-url">Loading...</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Analysis Results -->
+            <div class="section">
+                <h3 class="section-title">Page Analysis</h3>
+                <div class="analysis-stats">
+                    <div class="analysis-stat">
+                        <div class="stat-value" id="word-count">0</div>
+                        <div class="stat-label">Words</div>
+                    </div>
+                    <div class="analysis-stat">
+                        <div class="stat-value" id="reading-time">0 min</div>
+                        <div class="stat-label">Reading Time</div>
+                    </div>
+                    <div class="analysis-stat">
+                        <div class="stat-value" id="content-score">0%</div>
+                        <div class="stat-label">Content Score</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Key Topics -->
+            <div class="section">
+                <h3 class="section-title">Key Topics</h3>
+                <div class="topics-list" id="topics-list">
+                    <div class="loading-text">Analyzing page content...</div>
+                </div>
+            </div>
+
+            <!-- Action Buttons -->
+            <div class="section">
+                <h3 class="section-title">Quick Actions</h3>
+                <div class="analysis-actions">
+                    <button class="action-btn" id="summarize-page">
+                        <span class="material-icons">summarize</span>
+                        Summarize Page
+                    </button>
+                    <button class="action-btn" id="extract-keypoints">
+                        <span class="material-icons">key</span>
+                        Extract Key Points
+                    </button>
+                    <button class="action-btn" id="generate-quiz">
+                        <span class="material-icons">quiz</span>
+                        Generate Quiz
+                    </button>
+                </div>
+            </div>
+
+            <!-- Analysis Results -->
+            <div class="section" id="results-section" style="display: none;">
+                <h3 class="section-title">Analysis Results</h3>
+                <div class="results-content" id="results-content">
+                    <!-- Results will be populated here -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="analysis.js"></script>
+</body>
+</html>

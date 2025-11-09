@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comet Study - LearnMate</title>
+    <link rel="stylesheet" href="sidebar.css">
+    <link href="https://fonts.googleapis.com/css2?family=Google+Sans:ital,wght@0,400;0,500;0,700;1,400;1,500;1,700&display=swap" rel="stylesheet">
+    <link href="assets/material-icons.css" rel="stylesheet">
+</head>
+<body>
+    <div class="sidebar-container">
+        <!-- Clean Header with Comet Image -->
+        <header class="sidebar-header">
+            <div class="header-content">
+                <div class="logo">
+                    <img src="https://play-lh.googleusercontent.com/BlNHkzKeSb6wdZGKOHs6AUlnc5D3B9eRWdv31cw8vhaQtRlDC9Oyr5D9vh1_qntBlRIIa-jryhKXvt-f5N7M9x4=w240-h480-rw" 
+                         alt="Comet Study" 
+                         class="comet-image">
+                    <div class="logo-text">Comet Study</div>
+                </div>
+            </div>
+            <div class="header-actions">
+                <button class="icon-button" id="new-chat" title="New conversation">
+                    <span class="material-icons">New</span>
+                </button>
+                <button class="icon-button" id="settings-btn" title="Settings">
+                    <span class="material-icons">settings</span>
+                </button>
+            </div>
+        </header>
+<!-- Navigation Buttons -->
+<div class="sidebar-nav">
+    <button class="nav-button" id="open-dashboard">
+        <span class="material-icons"></span>
+        <span>Dashboard</span>
+    </button>
+    <button class="nav-button" id="open-focus">
+        <span class="material-icons"></span>
+        <span>Focus Mode</span>
+    </button>
+    <button class="nav-button" id="open-analysis">
+        <span class="material-icons"></span>
+        <span>Page Analysis</span>
+    </button>
+</div>
+        <!-- Main Chat Area -->
+        <div class="chat-container">
+            <div class="messages-container" id="messagesContainer">
+                <!-- Welcome Message -->
+                <div class="welcome-message">
+                    <div class="welcome-icon">
+                        <img src="https://play-lh.googleusercontent.com/BlNHkzKeSb6wdZGKOHs6AUlnc5D3B9eRWdv31cw8vhaQtRlDC9Oyr5D9vh1_qntBlRIIa-jryhKXvt-f5N7M9x4=w240-h480-rw" 
+                             alt="Comet Study" 
+                             class="welcome-comet-image">
+                    </div>
+                    <h2 class="welcome-title">How can I help you learn today?</h2>
+                    <p class="welcome-description">I'm here to help explain concepts, create study materials, and answer your questions.</p>
+                    
+                    <div class="quick-prompts">
+                        <div class="prompt-card" data-prompt="Explain machine learning basics">
+                            <span class="material-icons prompt-icon"></span>
+                            <span class="prompt-text">Explain machine learning basics</span>
+                        </div>
+                        <div class="prompt-card" data-prompt="Create a study plan for calculus">
+                            <span class="material-icons prompt-icon"></span>
+                            <span class="prompt-text">Create a study plan</span>
+                        </div>
+                        <div class="prompt-card" data-prompt="Summarize this article">
+                            <span class="material-icons prompt-icon"></span>
+                            <span class="prompt-text">Summarize content</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Quick Action Buttons -->
+            <div class="quick-actions">
+                <button class="quick-action-button" data-action="explain">
+                    <span class="material-icons"></span>
+                    Explain
+                </button>
+                <button class="quick-action-button" data-action="summarize">
+                    <span class="material-icons"></span>
+                    Summarize
+                </button>
+                <button class="quick-action-button" data-action="quiz">
+                    <span class="material-icons"></span>
+                    Quiz me
+                </button>
+            </div>
+
+            <!-- Input Area -->
+            <div class="input-container">
+                <div class="input-wrapper">
+                    <textarea 
+                        class="message-input" 
+                        id="messageInput"
+                        placeholder="Ask me anything..."
+                        rows="1"
+                    ></textarea>
+                    <button class="send-button" id="sendButton">
+                        <span class="material-icons">send</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="sidebar.js"></script>
+</body>
+</html>

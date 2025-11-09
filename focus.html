@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Focus Mode - Comet Study</title>
+    <link rel="stylesheet" href="focus.css">
+    <link href="https://fonts.googleapis.com/css2?family=Google+Sans:ital,wght@0,400;0,500;0,700;1,400;1,500;1,700&display=swap" rel="stylesheet">
+    <link href="assets/material-icons.css" rel="stylesheet">
+</head>
+<body>
+    <div class="focus-container">
+        <header class="focus-header">
+            <div class="header-content">
+                <div class="logo">
+                    <img src="https://play-lh.googleusercontent.com/BlNHkzKeSb6wdZGKOHs6AUlnc5D3B9eRWdv31cw8vhaQtRlDC9Oyr5D9vh1_qntBlRIIa-jryhKXvt-f5N7M9x4=w240-h480-rw" 
+                         alt="Comet Study" 
+                         class="comet-image">
+                    <div class="logo-text">Focus Mode</div>
+                </div>
+            </div>
+            <div class="header-actions">
+                <button class="icon-button" id="back-to-chat" title="Back to Chat">
+                    <span class="material-icons">Back</span>
+                </button>
+            </div>
+        </header>
+
+        <div class="focus-content">
+            <!-- Timer Display -->
+            <div class="timer-section">
+                <div class="timer-circle">
+                    <div class="timer-display" id="timer-display">25:00</div>
+                    <div class="timer-label" id="timer-label">Focus Time</div>
+                </div>
+            </div>
+
+            <!-- Timer Controls -->
+            <div class="controls-section">
+                <div class="control-buttons">
+                    <button class="control-btn primary" id="start-btn">
+                        <span class="material-icons"></span>
+                        Start
+                    </button>
+                    <button class="control-btn secondary" id="pause-btn" disabled>
+                        <span class="material-icons"></span>
+                        Pause
+                    </button>
+                    <button class="control-btn secondary" id="reset-btn">
+                        <span class="material-icons"></span>
+                        Reset
+                    </button>
+                </div>
+            </div>
+
+            <!-- Session Settings -->
+            <div class="settings-section">
+                <div class="setting-group">
+                    <label for="focus-duration">Focus Duration</label>
+                    <select id="focus-duration">
+                        <option value="15">15 minutes</option>
+                        <option value="25" selected>25 minutes</option>
+                        <option value="30">30 minutes</option>
+                        <option value="45">45 minutes</option>
+                    </select>
+                </div>
+                
+                <div class="setting-group">
+                    <label for="break-duration">Break Duration</label>
+                    <select id="break-duration">
+                        <option value="5">5 minutes</option>
+                        <option value="10" selected>10 minutes</option>
+                        <option value="15">15 minutes</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- Session Stats -->
+            <div class="stats-section">
+                <div class="stat-item">
+                    <div class="stat-value" id="sessions-completed">0</div>
+                    <div class="stat-label">Sessions</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-value" id="total-focus-time">0m</div>
+                    <div class="stat-label">Total Focus</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="focus.js"></script>
+</body>
+</html>

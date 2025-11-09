@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Settings - Comet Study</title>
+    <link rel="stylesheet" href="options.css">
+    <link href="assets/material-icons.css" rel="stylesheet">
+</head>
+<body>
+    <div class="settings-container">
+        <header class="settings-header">
+            <div class="logo">
+                <span class="material-icons"></span>
+                <h1>Comet Settings</h1>
+            </div>
+        </header>
+
+        <main class="settings-main">
+            <div class="settings-nav">
+                <button class="nav-btn active" data-section="api">API Settings</button>
+                <button class="nav-btn" data-section="appearance">Appearance</button>
+                <button class="nav-btn" data-section="notifications">Notifications</button>
+                <button class="nav-btn" data-section="privacy">Privacy</button>
+                <button class="nav-btn" data-section="about">About</button>
+            </div>
+
+            <div class="settings-content">
+                <!-- API Settings -->
+                <div class="settings-section active" id="api-section">
+                    <h2>API Configuration</h2>
+                    
+                    <div class="setting-group">
+                        <label for="api-key">Perplexity Comet API Key</label>
+                        <div class="input-with-button">
+                            <input type="password" id="api-key" placeholder="">
+                            <button class="btn-secondary" id="toggle-api-key">
+                                <span class="material-icons">visibility</span>
+                            </button>
+                        </div>
+                        <p class="setting-description">
+                            Get your API key from <a href="https://www.perplexity.ai" target="_blank">Perplexity AI</a>. 
+                            Your key is stored locally and never shared.
+                        </p>
+                    </div>
+
+                    <div class="setting-group">
+                        <label for="api-model">AI Model</label>
+                        <select id="api-model">
+                            <option value="comet">Comet (Recommended)</option>
+                            <option value="sonar">Sonar</option>
+                        </select>
+                    </div>
+
+                    <div class="setting-group">
+                        <label>
+                            <input type="checkbox" id="auto-detect-language">
+                            Auto-detect language
+                        </label>
+                        <p class="setting-description">
+                            Automatically detect the language of content for better explanations
+                        </p>
+                    </div>
+
+                    <button class="btn-primary" id="test-api">Test API Connection</button>
+                </div>
+
+                <!-- Appearance Settings -->
+                <div class="settings-section" id="appearance-section">
+                    <h2>Appearance</h2>
+                    
+                    <div class="setting-group">
+                        <label for="theme">Theme</label>
+                        <select id="theme">
+                            <option value="light">Light</option>
+                            <option value="dark">Dark</option>
+                            <option value="auto">Auto (System)</option>
+                        </select>
+                    </div>
+
+                    <div class="setting-group">
+                        <label for="font-size">Font Size</label>
+                        <select id="font-size">
+                            <option value="small">Small</option>
+                            <option value="medium" selected>Medium</option>
+                            <option value="large">Large</option>
+                        </select>
+                    </div>
+
+                    <div class="setting-group">
+                        <label>
+                            <input type="checkbox" id="compact-mode">
+                            Compact mode
+                        </label>
+                        <p class="setting-description">
+                            Use more compact layouts for better space utilization
+                        </p>
+                    </div>
+
+                    <div class="setting-group">
+                        <label>
+                            <input type="checkbox" id="animations" checked>
+                            Enable animations
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Notification Settings -->
+                <div class="settings-section" id="notifications-section">
+                    <h2>Notifications & Reminders</h2>
+                    
+                    <div class="setting-group">
+                        <label>
+                            <input type="checkbox" id="study-reminders" checked>
+                            Study reminders
+                        </label>
+                        <p class="setting-description">
+                            Get reminders to review your notes and flashcards
+                        </p>
+                    </div>
+
+                    <div class="setting-group">
+                        <label>
+                            <input type="checkbox" id="break-reminders">
+                            Break reminders
+                        </label>
+                        <p class="setting-description">
+                            Remind you to take breaks during long study sessions
+                        </p>
+                    </div>
+
+                    <div class="setting-group">
+                        <label for="reminder-frequency">Reminder Frequency</label>
+                        <select id="reminder-frequency">
+                            <option value="30">Every 30 minutes</option>
+                            <option value="60" selected>Every hour</option>
+                            <option value="120">Every 2 hours</option>
+                        </select>
+                    </div>
+
+                    <div class="setting-group">
+                        <label>
+                            <input type="checkbox" id="focus-notifications" checked>
+                            Focus mode notifications
+                        </label>
+                        <p class="setting-description">
+                            Show notifications when focus sessions start and end
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Privacy Settings -->
+                <div class="settings-section" id="privacy-section">
+                    <h2>Privacy & Data</h2>
+                    
+                    <div class="setting-group">
+                        <label>
+                            <input type="checkbox" id="analytics" checked>
+                            Anonymous usage analytics
+                        </label>
+                        <p class="setting-description">
+                            Help improve LearnMate by sending anonymous usage data
+                        </p>
+                    </div>
+
+                    <div class="setting-group">
+                        <label>
+                            <input type="checkbox" id="local-storage" checked>
+                            Store data locally
+                        </label>
+                        <p class="setting-description">
+                            Keep all your notes and data stored locally in your browser
+                        </p>
+                    </div>
+
+                    <div class="setting-group">
+                        <label>
+                            <input type="checkbox" id="clear-on-exit">
+                            Clear data on browser exit
+                        </label>
+                        <p class="setting-description">
+                            Automatically clear all data when you close the browser
+                        </p>
+                    </div>
+
+                    <div class="danger-zone">
+                        <h3>Danger Zone</h3>
+                        <button class="btn-danger" id="clear-all-data">
+                            <span class="material-icons">warning</span>
+                            Clear All Data
+                        </button>
+                        <p class="setting-description">
+                            Permanently delete all your notes, flashcards, and settings
+                        </p>
+                    </div>
+                </div>
+
+                <!-- About Section -->
+                <div class="settings-section" id="about-section">
+                    <h2>About Comet LearnMate</h2>
+                    
+                    <div class="about-content">
+                        <div class="version-info">
+                            <strong>Version:</strong> 1.0.0
+                        </div>
+                        
+                        <div class="description">
+                            <p>Comet LearnMate is an AI-powered educational browser extension that transforms any webpage into an interactive learning environment.</p>
+                        </div>
+
+                        <div class="links">
+                            <a href="#" class="link-btn">
+                                <span class="material-icons">description</span>
+                                Documentation
+                            </a>
+                            <a href="#" class="link-btn">
+                                <span class="material-icons">bug_report</span>
+                                Report Issue
+                            </a>
+                            <a href="#" class="link-btn">
+                                <span class="material-icons">star</span>
+                                Rate Extension
+                            </a>
+                        </div>
+
+                        <div class="credits">
+                            <h3>Credits</h3>
+                            <ul>
+                                <li>Powered by Perplexity Comet API</li>
+                                <li>Icons by Material Design</li>
+                                <li>Built with modern web technologies</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <footer class="settings-footer">
+            <button class="btn-primary" id="save-settings">Save Settings</button>
+            <button class="btn-secondary" id="reset-settings">Reset to Defaults</button>
+        </footer>
+    </div>
+    <script src="options.js"></script>
+</body>
+</html>
